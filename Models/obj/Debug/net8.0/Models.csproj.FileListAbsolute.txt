@@ -1,0 +1,11 @@
+C:\Users\quliy\source\repos\Class Library\Models\bin\Debug\net8.0\Models.deps.json
+C:\Users\quliy\source\repos\Class Library\Models\bin\Debug\net8.0\Models.dll
+C:\Users\quliy\source\repos\Class Library\Models\bin\Debug\net8.0\Models.pdb
+C:\Users\quliy\source\repos\Class Library\Models\obj\Debug\net8.0\Models.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\quliy\source\repos\Class Library\Models\obj\Debug\net8.0\Models.AssemblyInfoInputs.cache
+C:\Users\quliy\source\repos\Class Library\Models\obj\Debug\net8.0\Models.AssemblyInfo.cs
+C:\Users\quliy\source\repos\Class Library\Models\obj\Debug\net8.0\Models.csproj.CoreCompileInputs.cache
+C:\Users\quliy\source\repos\Class Library\Models\obj\Debug\net8.0\Models.dll
+C:\Users\quliy\source\repos\Class Library\Models\obj\Debug\net8.0\refint\Models.dll
+C:\Users\quliy\source\repos\Class Library\Models\obj\Debug\net8.0\Models.pdb
+C:\Users\quliy\source\repos\Class Library\Models\obj\Debug\net8.0\ref\Models.dll
